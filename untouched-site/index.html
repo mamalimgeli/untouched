@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UNTOUCHED</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Noto+Sans+Georgian:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050206;--panel:#120709;--line:#4a0d14;--red:#e3122b;--glow:#ff3b4f;--steel:#d8d4d6;--dim:#9a8a8d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--steel);font-family:"Noto Sans Georgian",Sylfaen,"Segoe UI",Arial,sans-serif;line-height:1.6}
+body{min-height:100%;background-image:radial-gradient(ellipse at 50% 0,#3a050c 0,rgba(5,2,6,0) 60%)}
+a{color:inherit;text-decoration:none}
+a:focus,button:focus,input:focus{outline:2px solid var(--glow);outline-offset:2px}
+.top{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:14px 22px;border-bottom:1px solid var(--line);background:rgba(5,2,6,.92);position:sticky;top:0;z-index:5}
+.brand{font-family:"Cinzel Decorative",Georgia,serif;font-size:20px;letter-spacing:2px;color:var(--steel)}
+.brand b{color:var(--red)}
+.nav a{display:inline-block;margin-left:8px;padding:8px 16px;border:1px solid var(--line);border-radius:3px;font-size:14px;cursor:pointer}
+.nav a.on{background:var(--red);border-color:var(--red);color:#fff}
+.page{display:none;max-width:1000px;margin:0 auto;padding:28px 20px 60px}
+.page.on{display:block}
+.hero{text-align:center}
+.logo{display:block;margin:0 auto;width:100%;max-width:520px;border:1px solid var(--line);border-radius:4px;box-shadow:0 0 60px rgba(227,18,43,.35)}
+.sym{color:var(--red);letter-spacing:10px;font-size:18px;margin:22px 0 6px}
+h1{font-family:"Cinzel Decorative","Noto Sans Georgian",Georgia,serif;font-size:30px;line-height:1.35;color:#fff;text-shadow:0 0 18px rgba(227,18,43,.7)}
+.lead{max-width:640px;margin:14px auto 0;color:var(--steel);font-size:17px}
+.btns{margin-top:26px}
+.btn{display:inline-block;margin:6px;padding:12px 24px;background:var(--red);color:#fff;border:1px solid var(--red);border-radius:3px;font-size:15px;font-weight:600;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--steel);border-color:var(--line)}
+.btn:hover{background:var(--glow);border-color:var(--glow)}
+.btn.ghost:hover{background:#1c0a0d;border-color:var(--red)}
+.feat{margin-top:44px;font-size:0}
+.f{display:inline-block;vertical-align:top;width:33.33%;padding:6px;font-size:15px}
+.f div{height:100%;padding:18px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:3px;text-align:left}
+.f strong{display:block;font-size:16px;margin-bottom:4px;color:#fff}
+.f span{color:var(--dim)}
+h2{font-family:"Cinzel Decorative","Noto Sans Georgian",Georgia,serif;font-size:26px;color:#fff;text-shadow:0 0 14px rgba(227,18,43,.6)}
+.sub{color:var(--dim);margin:6px 0 20px}
+.tools{margin-bottom:14px}
+.tools input{width:100%;max-width:340px;padding:11px 14px;background:var(--panel);border:1px solid var(--line);border-radius:3px;color:var(--steel);font-size:15px;font-family:inherit;margin-right:8px;margin-bottom:8px}
+.chip{display:inline-block;margin:0 6px 8px 0;padding:9px 16px;background:transparent;border:1px solid var(--line);border-radius:20px;color:var(--steel);font-size:14px;cursor:pointer;font-family:inherit}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.list{font-size:0}
+.card{display:inline-block;vertical-align:top;width:50%;padding:6px;font-size:15px}
+.card>div{height:100%;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:3px}
+.card h3{font-size:17px;color:#fff}
+.tag{display:inline-block;margin:6px 0;padding:2px 9px;border:1px solid var(--red);border-radius:3px;color:var(--glow);font-size:12px}
+.card p{color:var(--dim);margin-bottom:12px;font-size:14px}
+.card .btn{margin:0;padding:9px 18px;font-size:14px}
+.empty{padding:30px;text-align:center;color:var(--dim);border:1px dashed var(--line)}
+.foot{text-align:center;color:var(--dim);font-size:13px;padding:24px 10px;border-top:1px solid var(--line)}
+@media (max-width:700px){.f,.card{width:100%}h1{font-size:23px}.brand{font-size:16px}}
+
+.adm{margin:0 0 22px;padding:16px;background:#1a0509;border:1px solid var(--red);border-radius:3px}
+.adm h3{font-size:15px;color:#fff;margin-bottom:10px}
+.adm select,.adm input[type=text],.adm textarea{display:block;width:100%;max-width:460px;margin-bottom:8px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:3px;color:var(--steel);font-size:14px;font-family:inherit}
+.adm input[type=file]{display:block;margin-bottom:10px;color:var(--steel);font-size:14px}
+.adm .st{margin-left:10px;color:var(--glow);font-size:14px}
+.btn.del{background:transparent;border-color:var(--line);color:var(--dim);margin-left:8px}
+.media{width:100%;display:block;margin-bottom:12px;border:1px solid var(--line);border-radius:3px;background:#000;max-height:360px}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <a class="brand" href="#home">👑 UNTOUCHED</a>
+  <div class="nav"><a id="n-home" href="#home">🏠 მთავარი</a><a id="n-scripts" href="#scripts">📜 SKRIPT-ები</a><a id="n-view" href="#view">🎬 View SCRIPT</a></div>
+</div>
+
+<div class="page on" id="home">
+  <div class="hero">
+    <img class="logo" alt="UNTOUCHED" src="assets/logo.jpg">
+    <div class="sym">♛ ✦ ⛓ ✦ ♛</div>
+    <h1>🔥 კეთილი იყოს თქვენი ფეხი<br>UNTOUCHED საიტზე 🔥</h1>
+    <p class="lead">⚔️ აქ თქვენ შეძლებთ ნახოთ <b>lua</b> / <b>cs</b> ფაილები და გადმოწეროთ იგი. 💀</p>
+    <div class="btns">
+      <a class="btn" href="#scripts">📥 SKRIPT-ებზე გადასვლა</a>
+    </div>
+  </div>
+  <div class="feat">
+    <div class="f"><div><strong>📂 LUA ფაილები</strong><span>MoonLoader-ის სკრიპტები ერთ ადგილას.</span></div></div>
+    <div class="f"><div><strong>⚙️ CS ფაილები</strong><span>ნახე სია და გადმოწერე ერთი დაჭერით.</span></div></div>
+    <div class="f"><div><strong>🩸 UNTOUCHED</strong><span>შეუხებელი სტილი, სუფთა ფაილები.</span></div></div>
+  </div>
+</div>
+
+<div class="page" id="scripts">
+  <h2>📜 SKRIPT-ები</h2>
+  <p class="sub">⛓ აირჩიე ფაილი და დააჭირე გადმოწერას.</p>
+  <div class="tools">
+    <input id="q" type="text" placeholder="🔍 ძებნა...">
+    <button class="chip on" data-t="all">ყველა</button><button class="chip" data-t="lua">🌙 LUA</button><button class="chip" data-t="cs">⚙️ CS</button>
+  </div>
+  <div class="list" id="list"></div>
+</div>
+
+<div class="page" id="view">
+  <h2>🎬 View SCRIPT — Video / Photo</h2>
+  <p class="sub">🎥 აქ ჩანს, როგორ მუშაობს სკრიპტი: ვიდეოები და ფოტოები. </p>
+  <div class="list" id="mlist"></div>
+</div>
+
+<div class="foot">♛ UNTOUCHED ♛ &nbsp; ✦ &nbsp; © 2026</div>
+
+<script src="data.js"></script>
+<script>var ITEMS=window.ITEMS||[],tab="all",query="";
+function $(i){return document.getElementById(i);}
+function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function ok(u){return typeof u==="string"&&u.indexOf("files/")===0&&u.indexOf("..")<0;}
+function render(){
+  var a="",m="",i,it;
+  for(i=0;i<ITEMS.length;i++){
+    it=ITEMS[i];if(!ok(it.file))continue;
+    if(it.kind==="lua"||it.kind==="cs"){
+      if(tab!=="all"&&it.kind!==tab)continue;
+      if(query&&((it.title||"")+" "+(it.desc||"")).toLowerCase().indexOf(query)<0)continue;
+      a+='<div class="card"><div><h3>📄 '+esc(it.title)+'</h3><span class="tag">.'+esc(it.kind)+'</span><p>'+esc(it.desc||"")+'</p><a class="btn" href="'+esc(it.file)+'" download>📥 გადმოწერა</a></div></div>';
+    }else{
+      var el=it.kind==="video"?'<video class="media" controls preload="metadata" src="'+esc(it.file)+'"></video>':'<img class="media" alt="" src="'+esc(it.file)+'">';
+      m+='<div class="card"><div>'+el+'<h3>'+(it.kind==="video"?"🎥 ":"🖼 ")+esc(it.title)+'</h3><p>'+esc(it.desc||"")+'</p></div></div>';
+    }
+  }
+  $("list").innerHTML=a||'<div class="empty">💀 ფაილები ჯერ არ არის</div>';
+  $("mlist").innerHTML=m||'<div class="empty">🎬 ვიდეო/ფოტო ჯერ არ არის</div>';
+}
+document.addEventListener("click",function(ev){
+  var t=ev.target,i,ch;
+  if(t.getAttribute&&t.getAttribute("data-t")){
+    ch=document.getElementsByClassName("chip");for(i=0;i<ch.length;i++)ch[i].className="chip";
+    t.className="chip on";tab=t.getAttribute("data-t");render();
+  }
+});
+$("q").oninput=function(){query=this.value.toLowerCase();render();};
+function route(){
+  var h=(location.hash||"#home").replace("#",""),n=["home","scripts","view"],i;
+  if(n.indexOf(h)<0)h="home";
+  for(i=0;i<n.length;i++){$(n[i]).className="page"+(h===n[i]?" on":"");$("n-"+n[i]).className=(h===n[i]?"on":"");}
+  window.scrollTo(0,0);
+}
+window.onhashchange=route;route();render();</script>
+</body>
+</html>
